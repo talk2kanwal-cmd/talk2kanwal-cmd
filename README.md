@@ -1,6 +1,4 @@
-## Hi there 👋
 
-<!--
 # Hi, I'm Sumara Kanwal 👋
 
 **Machine Learning Engineer & Data Scientist** | RAG & LLM Applications | Python
@@ -30,4 +28,4 @@ Python · LangChain · ChromaDB · scikit-learn · XGBoost · Pandas / NumPy · 
 - 💼 Upwork: [sumarasuhail](https://www.upwork.com/freelancers/sumarasuhail)
 - 💼 LinkedIn: [in/sumara-kanwal-524417b8](https://linkedin.com/in/sumara-kanwal-524417b8)
 - 📬 Open to Machine Learning / Data Science / RAG & LLM engineering contract work.
--->
+
