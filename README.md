@@ -14,12 +14,11 @@ I build ML systems that turn messy data and documents into reliable, decision-re
 | Project | What it does |
 |---|---|
 | [rag-assistant](https://github.com/talk2kanwal-cmd/rag-assistant) | RAG Q&A over PDF/DOCX/MD documents with verifiable inline citations — hybrid BM25 + dense retrieval, Streamlit UI, and a measured evaluation harness (hit-rate@k, MRR, RAGAS) |
-| [AI-Powered Customer Support System (RAG + LLM + MLOps)](https://github.com/talk2kanwal-cmd/upwrok-llm-project) | Context-aware customer support answers retrieved from company documents, served via FastAPI with vector search and MLOps deployment practices |
+| [ai-customer-support-rag-llm-chatbot](https://github.com/talk2kanwal-cmd/ai-customer-support-rag-llm-chatbot) | RAG-based customer support chatbot using LLMs to deliver accurate, context-aware answers retrieved from company documents |
+| [customer-churn-prediction](https://github.com/talk2kanwal-cmd/customer-churn-prediction) | Churn prediction model trained on 10,000 customer behavioral records, with a 70/15/15 train-validation-test split for robust evaluation |
 | [object-detection](https://github.com/talk2kanwal-cmd/object-detection) | Computer-vision MVP detecting multiple objects in images/video — FastAPI REST API, Streamlit UI, Docker Compose |
 | [project-crypto](https://github.com/talk2kanwal-cmd/project-crypto) | Bitcoin price prediction on historical market data |
 | [urdu_Fake_news_detection_system-](https://github.com/talk2kanwal-cmd/urdu_Fake_news_detection_system-) | Urdu-language fake news classifier using NLP preprocessing |
-| [customer-segmentation-project](https://github.com/talk2kanwal-cmd/customer-segmentation-project) | Customer segmentation via clustering to support targeted marketing decisions |
-| [foryourstock](https://github.com/talk2kanwal-cmd/foryourstock) | Inventory forecasting app for online stores — predicts upcoming sales from past sales data and tells owners what to reorder, how much, and when, to avoid stockouts and overstock |
 
 ## Tech stack
 Python · LangChain · ChromaDB · scikit-learn · XGBoost · Pandas / NumPy · FastAPI · Streamlit · Docker · Power BI · SQL
